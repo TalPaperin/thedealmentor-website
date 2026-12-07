@@ -2,6 +2,12 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
+    { "source": "/bpo-and-centers", "destination": "/for-teams", "statusCode": 301 },
+    { "source": "/resources/bpo-ai-sales-tooling-guide", "destination": "/resources", "statusCode": 301 },
+    { "source": "/vs/cogito", "destination": "/vs", "statusCode": 301 },
+    { "source": "/vs/balto", "destination": "/vs", "statusCode": 301 },
+    { "source": "/vs/observe-ai", "destination": "/vs", "statusCode": 301 },
+    { "source": "/vs/second-nature", "destination": "/vs", "statusCode": 301 },
     { "source": "/login",          "destination": "https://app.thedealmentor.ai/login",          "permanent": false },
     { "source": "/register",       "destination": "https://app.thedealmentor.ai/register",       "permanent": false },
     { "source": "/dashboard",      "destination": "https://app.thedealmentor.ai/dashboard",      "permanent": false },

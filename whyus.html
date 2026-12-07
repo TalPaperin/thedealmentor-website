@@ -80,19 +80,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .compare-footnote{font-family:'Mulish',sans-serif;font-size:14px;color:var(--muted);text-align:center;margin-top:18px;line-height:1.6}
 .compare-footnote a{color:var(--accent-2);text-decoration:underline;text-underline-offset:3px}
 [data-theme="light"] .compare-footnote a{color:var(--accent)}
-.bpo-ribbon{display:inline-flex;align-items:center;gap:12px;margin:0 auto 30px;padding:8px 10px 8px 10px;border:1px solid color-mix(in srgb,var(--brand-blue) 42%,transparent);border-radius:999px;background:color-mix(in srgb,var(--brand-blue) 10%,transparent);font-family:'Mulish',sans-serif;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;line-height:1.3;transition:border-color .2s,background .2s,transform .2s;max-width:100%}
-.bpo-ribbon:hover{border-color:var(--brand-blue);background:color-mix(in srgb,var(--brand-blue) 16%,transparent);transform:translateY(-1px)}
-.bpo-ribbon .bpo-ribbon-tag{font-family:'Geist Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--brand-blue);padding:4px 9px;border-radius:999px;font-weight:700;flex-shrink:0}
-.bpo-ribbon .bpo-ribbon-arrow{color:var(--brand-blue);font-weight:800;flex-shrink:0;padding-right:6px}
-@media(max-width:560px){.bpo-ribbon{font-size:12.5px;gap:8px;padding:7px 8px}.bpo-ribbon .bpo-ribbon-tag{font-size:9px;padding:4px 7px}}
-.bpo-panel{position:relative;overflow:hidden;max-width:1000px;margin:0 auto;border-radius:22px;padding:40px clamp(24px,4vw,48px);background:linear-gradient(135deg,color-mix(in srgb,var(--brand-blue) 18%,var(--bg-card)),var(--bg-card) 64%);border:1px solid color-mix(in srgb,var(--brand-blue) 34%,transparent);box-shadow:0 26px 64px -26px rgba(0,0,0,.7)}
-.bpo-panel::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--grad)}
-.bpo-panel .bpo-eyebrow{font-family:'Geist Mono',monospace;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--brand-blue);font-weight:700;margin:0 0 12px}
-.bpo-panel h2{font-family:var(--font-display),'Anton',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.012em;font-size:clamp(24px,3.2vw,38px);color:var(--ink);line-height:1.06;margin:0 0 16px}
-.bpo-panel h2 em{font-style:normal;color:var(--brand-blue)}
-.bpo-panel p{font-family:'Mulish',sans-serif;font-size:16px;color:var(--text);line-height:1.7;max-width:72ch;margin:0 0 24px}
-.bpo-panel .bpo-stats{display:flex;flex-wrap:wrap;gap:10px 12px;margin:0 0 26px;list-style:none;padding:0}
-.bpo-panel .bpo-stats li{font-family:'Mulish',sans-serif;font-size:13.5px;font-weight:600;color:var(--ink);background:color-mix(in srgb,var(--brand-blue) 10%,transparent);border:1px solid color-mix(in srgb,var(--brand-blue) 28%,transparent);border-radius:999px;padding:8px 14px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"TheDealMentor.AI","legalName":"KSW Solutions","url":"https://www.thedealmentor.ai","logo":"https://www.thedealmentor.ai/DealMentor%20horizontal%20logo%20white.jpg","description":"A sales platform that pairs a live fractional CRO and a 24/7 Ask-the-CRO advisor with a full suite of AI sales tools, on every plan.","founder":{"@type":"Person","name":"Tal Paperin","url":"https://ksw.solutions"},"sameAs":["https://www.linkedin.com/company/thedealmentor","https://www.facebook.com/thedealmentor","https://www.youtube.com/@thedealmentoryt","https://x.com/DealMentorAI"]}
@@ -128,7 +115,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <button type="button" class="nav-dd-t" aria-haspopup="true">Who it's for<svg class="nav-dd-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
       <div class="nav-dd-menu" role="menu">
         <a href="/for-teams" role="menuitem">For Sales Teams<span>Managers + reps, up to 15</span></a>
-        <a href="/bpo-and-centers" role="menuitem">For BPOs &amp; Centers<span>Campaign certification at scale</span></a>
         <a href="/for-founders" role="menuitem">For Solo Founders<span>Selling your own deals</span></a>
       </div>
     </div>
@@ -158,12 +144,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <header class="hero">
   <div class="hero-aurora" aria-hidden="true"></div>
-  <a class="bpo-ribbon" href="/bpo-and-centers"><span class="bpo-ribbon-tag">BPO / Centers</span><span>Run a contact-center floor? There's a dedicated mode for you</span><span class="bpo-ribbon-arrow" aria-hidden="true">&rarr;</span></a>
   <h1 class="hero-h1">
     <span class="line">Not a sales tool. Not an AI.</span>
     <span class="line">Not a CRO. <em>All three.</em></span>
   </h1>
-  <p class="hero-sub">DealMentor sits in a category of one: a real CRM with a live fractional CRO inside, plus a full suite of AI sales tools, on every plan, configured three ways - <strong>solo founder</strong> ($119/mo), <strong>sales team</strong> ($399/mo), and <strong>BPO / contact center</strong> (from $999/month, sales-led). For a founder or a sales team it replaces a $140-290K stack; for a BPO it is the per-campaign system a QA spreadsheet can't be. Here's how that compares to your other options.</p>
+  <p class="hero-sub">DealMentor sits in a category of one: a real CRM with a live fractional CRO inside, plus a full suite of AI sales tools, on every plan, configured two ways - <strong>solo founder</strong> ($119/mo) and <strong>sales team</strong> ($399/mo). It replaces a $140-290K stack. Here's how that compares to your other options.</p>
 </header>
 
 <section class="solid">
@@ -257,7 +242,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </tr>
           <tr>
             <th scope="row">Cost</th>
-            <td class="compare-yes"><strong>$119/mo (founder) · $399/mo (team) · from $999/mo (BPO)</strong></td>
+            <td class="compare-yes"><strong>$119/mo (founder) · $399/mo (team)</strong></td>
             <td class="compare-no">$1,000+/mo</td>
             <td class="compare-partial">$20/mo (generic)</td>
             <td class="compare-no">$6,000-20,000/mo</td>
@@ -265,24 +250,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </tbody>
       </table>
     </div>
-    <p class="compare-footnote">For solo founders, sales teams up to 15 reps, and BPOs / contact centers up to 500 agents: pick DealMentor. For 15+ reps or 500+ agents with custom needs: <a href="/contact">talk to us about Enterprise</a>.</p>
-  </div>
-</section>
-
-<section class="solid">
-  <div class="section-inner">
-    <div class="bpo-panel">
-      <p class="bpo-eyebrow">For BPOs &amp; contact centers</p>
-      <h2>Run a floor of agents? <em>This was built for you, too.</em></h2>
-      <p>The whole platform reshapes around the per-campaign workflow. Paste a client's brief and get a Campaign Pack - cheat-sheet, rebuttal library, and certification - in about a minute. Certify every agent with branded, audit-ready records and verification IDs your client can check. Coaching cards from the misses, Practice-a-Call roleplay, and a readiness view across the floor. The same live CRO and 24/7 advisor every other plan gets.</p>
-      <ul class="bpo-stats">
-        <li>Campaign Pack in ~1 minute</li>
-        <li>Audit-ready certs + verification IDs</li>
-        <li>Unlimited agents per campaign</li>
-        <li>From $999/mo, sales-led</li>
-      </ul>
-      <a href="/bpo-and-centers" class="btn-primary btn-lg">See DealMentor for Centers <svg class="ico btn-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-    </div>
+    <p class="compare-footnote">For solo founders and sales teams up to 15 reps: pick DealMentor. For 15+ reps with custom needs: <a href="/contact">talk to us about Enterprise</a>.</p>
   </div>
 </section>
 
@@ -322,7 +290,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <article class="reason tile-flip">
         <div class="reason-head"><span class="reason-num">04</span><h3>We build your program. <em>Others need you to already have one.</em></h3></div>
-        <p class="reason-body">Gong, Salesloft, and most "AI assist" tools assume you already have a playbook, scripts, and a defined motion. BPO QA tools assume you already have a certified script. <strong>DealMentor builds all of that from scratch.</strong> Founders get a full sales program in fifteen minutes. Teams get a 6-doc program plus certification. BPOs paste the client's brief and get a Campaign Pack (cheat-sheet + rebuttals + cert) in about a minute. Same engine, three workflows.</p>
+        <p class="reason-body">Gong, Salesloft, and most "AI assist" tools assume you already have a playbook, scripts, and a defined motion. <strong>DealMentor builds all of that from scratch.</strong> Founders get a full sales program in fifteen minutes. Teams get a 6-doc program plus certification. Same engine, two workflows.</p>
         <div class="compare-row">
           <div class="compare-col theirs"><div class="compare-label">Others</div><div class="compare-text">Require an existing playbook, message, and motion to be useful.</div></div>
           <div class="compare-col ours"><div class="compare-label">DealMentor</div><div class="compare-text">Builds your entire sales program from scratch in fifteen minutes.</div></div>
@@ -340,7 +308,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <article class="reason tile-flip">
         <div class="reason-head"><span class="reason-num">06</span><h3>A true virtual CRO. <em>Not a training tool.</em></h3></div>
-        <p class="reason-body">A CRO builds the playbook, defines the ICP, writes the scripts, runs the outreach, plans demand-gen, manages pipeline or campaign readiness, coaches reps or certifies agents, and gives strategic guidance. DealMentor does all of that - sales program (or Campaign Pack for BPOs), copilot, outreach, a built-in CRM (or Readiness Overview), marketing plan, Practice-a-Call, certification (per-rep or per-campaign with audit-ready records) - and gives you live human CRO access plus a 24/7 AI advisor on top.</p>
+        <p class="reason-body">A CRO builds the playbook, defines the ICP, writes the scripts, runs the outreach, plans demand-gen, manages pipeline, coaches and certifies reps, and gives strategic guidance. DealMentor does all of that - sales program, copilot, outreach, a built-in CRM, marketing plan, Practice-a-Call, per-rep certification - and gives you live human CRO access plus a 24/7 AI advisor on top.</p>
         <div class="compare-row">
           <div class="compare-col theirs"><div class="compare-label">Others</div><div class="compare-text">Single-function tools: recording, sequencing, OR training. Never all of it.</div></div>
           <div class="compare-col ours"><div class="compare-label">DealMentor</div><div class="compare-text">Every CRO function in one platform, plus live human access and 24/7 AI advisor.</div></div>
@@ -348,11 +316,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <article class="reason tile-flip">
-        <div class="reason-head"><span class="reason-num">07</span><h3>Solo, team, or contact-center floor. <em>We ship for each.</em></h3></div>
-        <p class="reason-body">Every other "AI sales platform" picks a lane. DealMentor ships <strong>three different products under one platform</strong>, picked at signup. <strong>Founder Mode</strong> (4-doc program for the solo seller). <strong>Team Mode</strong> (6-doc program + certification + manager dashboard for up to 15 reps). <strong>BPO Mode</strong> (per-campaign Campaign Packs + audit-ready certs + coaching cards for 50-500 agents). Same engine, same CRO, three workflows.</p>
+        <div class="reason-head"><span class="reason-num">07</span><h3>Selling solo or running a team. <em>We ship for each.</em></h3></div>
+        <p class="reason-body">Every other "AI sales platform" picks a lane. DealMentor ships <strong>two different products under one platform</strong>, picked at signup. <strong>Founder Mode</strong> (4-doc program for the solo seller). <strong>Team Mode</strong> (6-doc program + certification + manager dashboard for up to 15 reps). Same engine, same CRO, two workflows.</p>
         <div class="compare-row">
-          <div class="compare-col theirs"><div class="compare-label">Others</div><div class="compare-text">Pick one audience (usually mid-market sales teams). Solo founders, freelancers, and BPO floors are afterthoughts.</div></div>
-          <div class="compare-col ours"><div class="compare-label">DealMentor</div><div class="compare-text">Three dedicated modes, each with its own program structure, pricing, and coaching style. <a href="/for-founders" style="color:var(--accent-2);text-decoration:underline">Founders</a> · <a href="/for-teams" style="color:var(--accent-2);text-decoration:underline">Teams</a> · <a href="/bpo-and-centers" style="color:var(--accent-2);text-decoration:underline">BPOs/Centers</a>.</div></div>
+          <div class="compare-col theirs"><div class="compare-label">Others</div><div class="compare-text">Pick one audience (usually mid-market sales teams). Solo founders and freelancers are afterthoughts.</div></div>
+          <div class="compare-col ours"><div class="compare-label">DealMentor</div><div class="compare-text">Two dedicated modes, each with its own program structure, pricing, and coaching style. <a href="/for-founders" style="color:var(--accent-2);text-decoration:underline">Founders</a> · <a href="/for-teams" style="color:var(--accent-2);text-decoration:underline">Teams</a>.</div></div>
         </div>
       </article>
     </div>
@@ -362,7 +330,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="final-cta">
   <p class="final-eyebrow">The only platform of its kind</p>
   <h2>Live CRO access. <em>On every plan.</em></h2>
-  <p>No other sales platform does this. Every subscription includes direct access to a fractional CRO and a 24/7 Ask-the-CRO advisor. One session covers the monthly cost. Start your free trial: 7 days on Founder, 14 days on Team / Growth, 14 days on BPO / Centers (one campaign, see-it-work). Rolling out BPO across your floor is sales-led, from $999/month, scoped on a call. No credit card to start any trial.</p>
+  <p>No other sales platform does this. Every subscription includes direct access to a fractional CRO and a 24/7 Ask-the-CRO advisor. One session covers the monthly cost. Start your free trial: 7 days on Founder, 14 days on Team / Growth. No credit card to start any trial.</p>
   <div class="final-ctas">
     <a href="https://app.thedealmentor.ai/register" class="btn-primary btn-lg">Start Free</a>
     <a href="/pricing" class="btn-secondary btn-lg">See Plans</a>
@@ -376,7 +344,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="footer-copy">by KSW Solutions · Virtual CRO Platform<br>&copy; 2026 <a href="https://ksw.solutions/?utm_source=website&amp;utm_medium=footer&amp;utm_campaign=copyright" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:2px">KSW Solutions</a>. DealMentor&reg; is a registered trademark of Tal Paperin.</div>
     </div>
     <div class="footer-links">
-      <a href="/bpo-and-centers">For BPOs &amp; Centers</a>
       <a href="/vs">Comparisons</a>
       <a href="/resources">Resources</a>
       <a href="/security">Security</a><a href="/privacy">Privacy</a>
