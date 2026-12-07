@@ -39,7 +39,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/spine.css?v=20261122a">
-<link rel="stylesheet" href="/nav.css?v=e060e708">
+<link rel="stylesheet" href="/nav.css?v=e1f5f075">
 <script>document.documentElement.classList.add('js');var __dmTheme=localStorage.getItem('dm-theme');if(__dmTheme==='light')document.documentElement.setAttribute('data-theme','light');</script>
 <style>
 .vs-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:36px}
@@ -72,7 +72,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="nav-links" id="navLinks">
     <a href="https://app.thedealmentor.ai/login" class="nav-login-m">Log In</a>
     <a href="/pricing">Pricing</a>
-    <a href="/whyus">Why Us</a>
+    <div class="nav-dd">
+      <button type="button" class="nav-dd-t" aria-haspopup="true">Why Us<svg class="nav-dd-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <div class="nav-dd-menu" role="menu">
+        <a href="/whyus" role="menuitem">Why Choose Us<span>The seven reasons</span></a>
+        <a href="/vs" role="menuitem" class="active">Us Vs<span>Honest comparisons, tool by tool</span></a>
+      </div>
+    </div>
     <a href="/about">About KSW</a>
     <a href="/platform">Platform</a>
     <div class="nav-dd">
@@ -194,6 +200,48 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h3>Specialist simulation vs bundled arc</h3>
         <p>Second Nature is best-of-breed AI role-play. DealMentor includes simulation as one tool inside a bundle that also covers playbook, copilot, and CRO.</p>
         <span class="vs-go">Read the comparison <span aria-hidden="true">→</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="solid">
+  <div class="section-inner">
+    <div class="section-head-center">
+      <p class="eyebrow">From the blog</p>
+      <h2 class="section-h2">Against AI assistants <em>and workarounds.</em></h2>
+      <p class="section-sub">Already selling with ChatGPT, a Notion board or an AI agent? These posts go deeper on what each one does well and where it stops.</p>
+    </div>
+    <div class="vs-grid">
+      <a href="/blog/why-dealmentor-beats-chatgpt-for-sales-tool-by-tool" class="vs-card">
+        <p class="vs-label">DealMentor vs ChatGPT</p>
+        <h3>A blank chat vs your sales program</h3>
+        <p>ChatGPT is fast and articulate, but you explain your product and buyer to it. DealMentor runs every tool on your context. Ten tools, compared one by one.</p>
+        <span class="vs-go">Read the post <span aria-hidden="true">→</span></span>
+      </a>
+      <a href="/blog/dealmentor-vs-grok-bot" class="vs-card">
+        <p class="vs-label">DealMentor vs Grok Bot</p>
+        <h3>An assistant vs a CRO</h3>
+        <p>Grok Bot does what you tell it. DealMentor tells you what to do. See what each one is good at, side by side, and which one you need.</p>
+        <span class="vs-go">Read the post <span aria-hidden="true">→</span></span>
+      </a>
+      <a href="/blog/notion-crm" class="vs-card">
+        <p class="vs-label">DealMentor vs Notion</p>
+        <h3>A flexible database vs a next move</h3>
+        <p>A Notion CRM is cheap, flexible and fine for a few deals and one seller. Here is where it stops, and how to tell you have outgrown it.</p>
+        <span class="vs-go">Read the post <span aria-hidden="true">→</span></span>
+      </a>
+      <a href="/blog/looking-for-a-gong-alternative-you-might-need-something-different-entirely-for-your-sales" class="vs-card">
+        <p class="vs-label">Looking for a Gong alternative?</p>
+        <h3>Studying past calls vs running the next one</h3>
+        <p>Gong is exceptional for enterprise teams with calls to analyze. Most lean teams need a sales program first. Here is how to tell which one you need.</p>
+        <span class="vs-go">Read the post <span aria-hidden="true">→</span></span>
+      </a>
+      <a href="/blog/how-dealmentor-s-knowledge-base-beats-genai-for-creating-smarter-outputs" class="vs-card" style="grid-column:1/-1">
+        <p class="vs-label">DealMentor Knowledge Base vs generative AI</p>
+        <h3>Generic answers vs answers built on your documents</h3>
+        <p>Generative AI gives you the average answer. The Knowledge Base reads your pricing, case studies and buyer profiles every time it writes something for you.</p>
+        <span class="vs-go">Read the post <span aria-hidden="true">→</span></span>
       </a>
     </div>
   </div>
